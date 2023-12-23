@@ -1,6 +1,6 @@
-Windows System Managament
+## Windows System Managament
 
-Windows Özellikleri
+# Windows Özellikleri
 
 Continuum > Windows mobile işletim sistemi olan telefonlara windowsu bağlamaya yarar
 Cortana > Windows sesli asistan
@@ -29,7 +29,7 @@ Start Screen Control > Başlat menüsünü düzenler
 Windows To Go > Windows'u USB den çalışmasını sağlar
 Long Term Servicing Branch > İşletim sistemi stabilizasyon sağlar, sade işletim sistemidir. Her güncellemeyi almaz
 
-dxdiag ile makine sanal mı fiziksel mi görebilirsin
+## dxdiag ile makine sanal mı fiziksel mi görebilirsin
 
 işletim sistemini bitlocker ile kilitlersen insert a usb diyerek sadece usb takıldığında işletim sistemi çalışır usb olmazsada recovery key ile çalışır
 
